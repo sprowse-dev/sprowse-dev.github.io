@@ -1,818 +1,128 @@
-<!doctype html>
-<html lang="en">
-  <head>
-      
-    <!-- =======================================================
-    * Title: Portfolio Site
-    * Author: Sam Prowse
-    ======================================================== -->
-      
-      
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-      
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
-      
-    <!--My CSS-->
-    <link rel="stylesheet" href="style.css" type="text/css">
-      
-    <!--Bootstrap JS-->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
-      
-    <!--jQuery-->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.js"></script>
-      
-    <!--Custom Scripts-->
-    <script src="functions.js" type="text/javascript"></script>
-    
-      
-      
-    <title>Sam Prowse</title>
-  </head>
-    
-    
-    
-    
-  <body>
-      
-    <div class="container-fluid pt-5 pb-5">
-        <header class="sticky-top" style="display: none;">
-            <div class="container text-center">
-                <div class="home-link"><a href="index.html">
-                    <img class="profile mb-4" src="img/samp-2.jpg" width="150" height="150" alt="Photo of Sam" href="index.html"/></a>
-                    <h1 class="title">Sam Prowse</h1>
-                    <h4 class="font-weight-lighter mb-4">Web Developer</h4>
-                    <p class="blurb" style="padding:0px;">Specializing in Wordpress and Front-End Development</p>
-                </a></div>
-                
-                
-                <!--Email/Resume Button Section-->
-                <div class="button-div" style="display:none;">
-                    <button class="btn btn-primary pt-1 pb-2 email-button button-hover">      
-                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-envelope-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                            <path fill-rule="evenodd" d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555zM0 4.697v7.104l5.803-3.558L0 4.697zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757zm3.436-.586L16 11.801V4.697l-5.803 3.546z"/>
-                        </svg>
-                    </button>
-                    
-                    <button class="btn btn-outline-primary resume-button button-hover">Resume</button>
-                </div>
-                
-                <div class="row justify-content-center email-section" style="display: none;">
-                    <div class="col-12 col-md-6 col-lg-4">
-                        <div class="mt-5">
-                            <div class="card card-body">
-                                <!-- The text field -->
-                                
-                                <input type="text" value="smp291@proton.me" id="emailAddress">
-
-                                <!-- The button used to copy the text -->
-                                <button type="button" onclick="copyToClip()" class="btn btn-primary button-copy">Copy</button>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!--Email/Resume Button Section End-->
-                
-                
-                <!--Resume Dropdown Section-->
-                
-                
-                <div class="row justify-content-center resume-section" style="display: none;">
-                    <div class="col-12 col-md-9 col-lg-6">
-                        <div class="mt-5 mb-5 border-top pt-5">
-                            <h5 class="title text-primary">Education</h5>
-                            <h6 class="subtitle">The College of New Jersey  
-                            <span class="text-small font-weight-light">| 2009-2013</span></h6><p class="font-weight-light">BFA Digital Art<br>Minor Computer Science</p>
-                            
-                            <br>
-                            
-                            <h5 class="title text-primary">Certificates</h5>
-                            <h6 class="subtitle">Codecademy</h6>
-                            <p class="font-weight-light">
-                                
-                               
-                                HTML, CSS, Javascript
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/html-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/css-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/javascript-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                                
-                                <br>
-                                
-                                PHP
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/php-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-
-                                <br>
-
-                                SQL
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/sql-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                                 
-                                <br>
-                                Bootstrap
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/bootstrap-cert.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                            </p>
-
-                            <h6 class="subtitle">Udemy</h6>
-                            <p class="font-weight-light">
-                                
-                               
-                                Complete Wordpress Theme and Plugin Development Course
-                                <span class="badge badge-pill badge-primary py-1 px-1 align-middle">
-                                    <a href="certs/udemy-cert-1.pdf" target="_blank">
-                                        <svg width="1em" height="1em" viewBox="0 0 16 16" class="bi bi-file-text-fill" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                                        <path fill-rule="evenodd" d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
-                                        </svg>
-                                    </a>
-                                </span>
-                            
-                            <br>
-                            
-                            <h5 class="title text-primary">Work Experience</h5>
-                            <br>
-                            <h6 class="subtitle">Douglas Toys
-                            <span class="text-small font-weight-light">| 2024-Present</span></h6>
-                            <p class="font-weight-light">Wordpress Developer</p>
-                            <br>
-                            <h6 class="subtitle">Square Digital
-                            <span class="text-small font-weight-light">| 2024-2025</span></h6>
-                            <p class="font-weight-light">Wordpress Development Contractor</p>
-                            
-                            <br>
-                            
-                            <h6 class="subtitle">ThinkDM2
-                            <span class="text-small font-weight-light">| 2023</span></h6>
-                            <p class="font-weight-light">Front-End Development + UX Design Contractor</p>
-                            
-                            <br>
-                                
-                            <h6 class="subtitle">Tabrasa, LLC
-                            <span class="text-small font-weight-light">| 2014-Present</span></h6>
-                            <p class="font-weight-light">Senior Web and Graphic Designer</p>
-                            
-                            <br>
-                            
-                            <h6 class="subtitle">Hopeworks 'N Camden
-                            <span class="text-small font-weight-light">| March - November 2014</span></h6>
-                            <p class="font-weight-light">Web and UX Designer</p>
-                            
-                            
-                            <br>
-                            
-                            <h6 class="subtitle">The College of New Jersey
-                            <span class="text-small font-weight-light">| May 2013 - March 2014</span></h6>
-                            <p class="font-weight-light">Wordpress Web Designer and Content Manager</p>
-                            
-                            <br>
-
-                            <h6 class="subtitle">The Green Economy
-                            <span class="text-small font-weight-light">| Fall 2012</span></h6>
-                            <p class="font-weight-light">Web Development Intern</p>
-                            
-                            <br>
-                            <button type="button" class="btn btn-outline-primary button-hover" onclick="document.location='https://www.linkedin.com/in/sam-prowse-aa316058/'">Linkedin</button>
-                            
-                            <button type="button" class="btn btn-outline-primary button-hover" onclick="document.location='img/SProwse-Resume.pdf'">PDF Resume</button>
-                            
-                        </div>
-                    </div>
-                </div>
-                
-                
-                
-                
-            </div>
-        </header>
-    </div>
-
-      
-    <main class="container-fluid pt-5 project-section">
-     
-        <div class="container">
-            
-            <!--------------------------ROW 1------------------------------>
-            
-            <div class="sites-header">
-                <div class="sites-header-content">
-                    <h2>Sites & Plugins</h2>
-                    <h3>Freelance</h3>
-                    <p class="blurb">Mobile-responsive HTML, CSS, JavaScript, PHP with Wordpress CMS</p>
-                </div>
-            </div>
-            
-               <div class="row">
-            
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://douglasstag.wpenginepowered.com/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Douglas Design + Development</h5>
-                    </div>
-
-                        <img src="img/tn-douglas.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                        <ul class="list-group list-group-flush">
-                            <a href="https://douglasstag.wpenginepowered.com/" class="list-group-item list-group-item-action">View Website</a>
-                            <a href="https://www.figma.com/proto/4aDvNaGqUOSno0swsoOMb6/Douglas-Designs?node-id=2030-1170&t=xnh1q6KIMyxLIdnO-1" class="list-group-item list-group-item-action">View UX Design Mockup in Figma</a>
-                         </ul>
-                </div>
-                </a>
-            </div> 
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://tsibinc.com/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">TSIB Design + Development</h5>
-                    </div>
-
-                        <img src="img/tn-tsib.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                    
-                    <ul class="list-group list-group-flush">
-                        <a href="https://tsibinc.com/" class="list-group-item list-group-item-action">View Website</a>
-                        <a href="https://www.figma.com/proto/W2f01nhu2zziDsBDz0bd2o/Untitled?node-id=1-10&t=jB4WpSIGSjhHicBB-1" class="list-group-item list-group-item-action">View UX Design Mockup in Figma</a>
-                    </ul>
-                </div>
-                </a>
-            </div>
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://sscs.ieee.org/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">SSCS Design + Development</h5>
-                    </div>
-
-                        <img src="img/tn-sscs.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                        <ul class="list-group list-group-flush">
-                            <a href="https://sscs.ieee.org/" class="list-group-item list-group-item-action">View Website</a>
-                            <a href="https://www.figma.com/proto/YzbTcemVbpTNmJJ5WW8hYy/Untitled?node-id=1-2&t=jB4WpSIGSjhHicBB-1" class="list-group-item list-group-item-action">View UX Design Mockup in Figma</a>
-                        </ul>
-                </div>
-                </a>
-            </div>
-            
-            
-        
-                
-            
-
-            
-            
-            
-            
-            <div class="row">
-
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://alumaclad.com/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Alumaclad Development</h5>
-                    </div>
-
-                        <img src="img/tn-alum.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                        <ul class="list-group list-group-flush">
-                            <a href="https://alumaclad.com/" class="list-group-item list-group-item-action">View Website</a>
-                        </ul>
-                </div>
-                </a>
-            </div>  
-            
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://itcc.ieee.org">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">IEEE ITCC Development</h5>
-                    </div>
-
-                        <img src="img/tn-itcc.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                        <ul class="list-group list-group-flush">
-                            <a href="https://itcc.ieee.org" class="list-group-item list-group-item-action">View Website</a>
-                        </ul>
-                </div>
-                </a>
-            </div>
-        
-                
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://vyvebroadband.com/service-areas/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Vyve Custom Map Plugin</h5>
-                    </div>
-
-                        <img src="img/tn-vyve.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-                        <ul class="list-group list-group-flush">
-                            <a href="https://vyvebroadband.com/service-areas/" class="list-group-item list-group-item-action">View Map Plugin</a>
-                        </ul>
-                </div>
-                </a>
-            </div>
-
-            
-            
-        </div> 
-     
-            
-            <!--------------------------END ROW 1------------------------------>
-
-
-
-           
-
-
-
-
-             <!--------------------------ROW 3------------------------------>
-        <div class="container">
-            
-            <div class="sites-header">
-                <div class="sites-header-content">
-                    <h2>Site Templates</h2>
-                    <h3>Design + Development For Tabrasa</h3>
-                    <p class="blurb">Mobile-responsive HTML and CSS, Wireframes in Figma</p>
-                </div>
-            </div>
-        
-            <div class="row">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="bestloan-sites/site-1/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">BestLoan White Template + Landing Page</h5>
-                        </div>
-
-                            <img src="img/tn-site-1.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="bestloan-sites/site-1/index.html" class="list-group-item list-group-item-action">View website template</a>
-                            <a href="landing-pages/lp-1/index.html" class="list-group-item list-group-item-action">View landing page</a>
-                            <a href="figma/bestloan-site-1.png" class="list-group-item list-group-item-action">View wireframe</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="bestloan-sites/site-2/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">BestLoan Black Template + Landing Page</h5>
-                        </div>
-
-                            <img src="img/tn-site-2.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="bestloan-sites/site-2/index.html" class="list-group-item list-group-item-action">View website template</a>
-                            <a href="landing-pages/lp-2/index.html" class="list-group-item list-group-item-action">View landing page</a>
-                            <a href="figma/bestloan-site-2.jpg" class="list-group-item list-group-item-action">View mockup</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="bestloan-sites/site-3/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">BestLoan Blue Template + Landing Page</h5>
-                        </div>
-
-                            <img src="img/tn-site-3.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="bestloan-sites/site-3/index.html" class="list-group-item list-group-item-action">View website template</a>
-                            <a href="landing-pages/lp-3/index.html" class="list-group-item list-group-item-action">View landing page</a>
-                            </ul>
-
-                    </div>
-                    </a>
-                </div>
-            </div>
-        
-        </div>
-            <!--------------------------END ROW 3------------------------------>
-
-
-
-
-            <!--------------------------ROW 5------------------------------>
-        <div class="container">
-
-            <h2>Email Newsletter Templates</h2>
-            <h3>Design + Development For Tabrasa</h3>
-            <p class="blurb">Mobile-responsive HTML and CSS, tested in Email on Acid</p>
-        
-            <div class="row">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="email-newsletters/you-mag/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">You Magazine</h5>
-                        </div>
-
-                            <img src="img/tn-ym.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/you-mag" class="list-group-item list-group-item-action">View code on github</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="email-newsletters/real-insight/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Real Insight</h5>
-                        </div>
-
-                            <img src="img/tn-ri.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/real-insight" class="list-group-item list-group-item-action">View code on github</a>
-                            <a href="figma/real-insight.png" class="list-group-item list-group-item-action">View mockup</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="email-newsletters/homes-money/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Homes &amp; Money</h5>
-                        </div>
-
-                            <img src="img/tn-ham.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/homes-money" class="list-group-item list-group-item-action">View code on github</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-            </div>
-        </div>    
-            <!--------------------------END ROW 5------------------------------>
-
-
-
-            
-
-
-            <!--------------------------ROW 5------------------------------>
-            <!--
-            <h2>Shopify Pages and Email Template</h2>
-            <h3>For Tabrasa</h3>
-            <p class="blurb">Mobile-responsive HTML and CSS</p>
-        
-            <div class="row">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="https://b5e82b-f7.myshopify.com/">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Shopify Shop Page</h5>
-                        </div>
-
-                            <img src="img/tn-tabshopify.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/you-mag" class="list-group-item list-group-item-action">View code on github</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-               <div class="col-12 col-md-6 col-lg-4">
-                    <a href="tab-shopify-email.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">E-book Promotion Email</h5>
-                        </div>
-
-                            <img src="img/tn-shopemail.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                       <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/real-insight" class="list-group-item list-group-item-action">View code on github</a>
-                            <a href="figma/real-insight.png" class="list-group-item list-group-item-action">View mockup</a>
-                        </ul> 
-
-                    </div>
-                    </a>
-                </div>
-                
-               <div class="col-12 col-md-6 col-lg-4">
-                    <a href="email-newsletters/homes-money/index.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Homes &amp; Money</h5>
-                        </div>
-
-                            <img src="img/tn-ham.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                        <ul class="list-group list-group-flush">
-                            <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/email-newsletters/homes-money" class="list-group-item list-group-item-action">View code on github</a>
-                        </ul>
-
-                    </div>
-                    </a>
-                </div>
-                
-            </div>
-            -->
-            
-            <!--------------------------END ROW 5------------------------------>
-
-
-
-
-
-
-
-
-
-            <!--------------------------ROW 2------------------------------>
-            <!--
-            <h2>Graphic Design</h2>
-            <h3>For Thinkdm2</h3>
-            <p class="blurb">Adobe XD</p>
-        
-            <div class="row">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="ntdas.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">NTDAS Logos</h5>
-                        </div>
-
-                            <img src="img/tn-ntdas.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="openhouse.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Open House Flyer Designs</h5>
-                        </div>
-
-                            <img src="img/tn-openhouse.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                    </div>
-                    </a>
-                </div>
-                
-                <div class="col-12 col-md-6 col-lg-4">
-                    <a href="tabrasa-design.html">
-                    <div class="card mb-5">
-
-                        <div class="card-body">
-                            <h5 class="card-title">Various Graphics for Tabrasa</h5>
-                        </div>
-
-                            <img src="img/tn-tab.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                    </div>
-                    </a>
-                </div>
-                
-            </div>
-            -->
-            <!--------------------------END ROW 2------------------------------>
-
-
-
-
-
-
-
-
-
-            <!--------------------------ROW 2----------------------------
-        <div class="container">
-            <div class="sites-header">
-                <div class="sites-header-content">
-                    <h2>Custom Wordpress Themes</h2>
-                    <h3>Personal Projects</h3>
-                    <p class="blurb">Mobile-responsive HTML, CSS, JavaScript, PHP with Wordpress CMS, Wireframes in Figma</p>
-                </div>
-            </div>
-            
-               <div class="row">
-            
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://sprowse-dev.com/website_1486da28/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Green - Custom Wordpress Theme</h5>
-                    </div>
-
-                        <img src="img/tn-wp-3.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                </div>
-                </a>
-            </div>
-        
-                
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://sprowse-dev.com/FoodBlogger/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Food Blogger - Custom Wordpress Theme</h5>
-                    </div>
-
-                        <img src="img/tn-wp-2.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                </div>
-                </a>
-            </div>
-
-            
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="wordpress-templates/photo-portfolio/index.html">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Photographer Portfolio</h5>
-                    </div>
-
-                        <img src="img/tn-wp-1.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                    <ul class="list-group list-group-flush">
-                        <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/wordpress-templates/photo-portfolio" class="list-group-item list-group-item-action">View code on github</a>
-                        <a href="figma/photo-site-1.jpg" class="list-group-item list-group-item-action">View wireframe</a>
-                    </ul>
-
-                </div>
-                </a>
-            </div>             
-        </div>
-
-        -->
-            
-            <!--------------------------END ROW 2------------------------------>
-            
-
-
-
-            <!--------------------------ROW 2----------------------------
-        <div class="container"> 
-            <div class="sites-header">
-                <div class="sites-header-content">
-                    <h2>React Projects</h2>
-                    <h3>Personal Projects</h3>
-                    <p class="blurb">Mobile-responsive HTML, CSS, and React</p>
-                </div>
-            </div>
-            
-               <div class="row">
-            
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://food-delivery-5bv3.vercel.app/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Food Delivery App Project</h5>
-                    </div>
-
-                        <img src="img/tn-react-food.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                </div>
-                </a>
-            </div>
-        </div>
-                
-           <!-- <div class="col-12 col-md-6 col-lg-4">
-                <a href="https://sprowse-dev.com/FoodBlogger/">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Food Blogger - Custom Wordpress Theme</h5>
-                    </div>
-
-                        <img src="img/tn-wp-2.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                </div>
-                </a>
-            </div>
-
-            
-            <div class="col-12 col-md-6 col-lg-4">
-                <a href="wordpress-templates/photo-portfolio/index.html">
-                <div class="card mb-5">
-
-                    <div class="card-body">
-                        <h5 class="card-title">Photographer Portfolio</h5>
-                    </div>
-
-                        <img src="img/tn-wp-1.jpg" class="card-img-bottom border-top border-bottom" alt="Image of the project."/>
-
-                    <ul class="list-group list-group-flush">
-                        <a href="https://github.com/sprowse-dev/sprowse-dev.github.io/tree/main/wordpress-templates/photo-portfolio" class="list-group-item list-group-item-action">View code on github</a>
-                        <a href="figma/photo-site-1.jpg" class="list-group-item list-group-item-action">View wireframe</a>
-                    </ul>
-
-                </div>
-                </a>
-            </div>             -->
-
-            
-            <!--------------------------END ROW 2------------------------------>
-
-
-
-
-            
-            
-           
-            
-            
-            
-         
-    </div>
-       
-     
-
-                
-        
-    </main>
-        
-    <footer>
-        <div class="container text-center pt-5 pb-3">
-            <h5 class="title">Portfolio Site</h5>
-            <p class="text-muted mb-4">HTML, CSS, Bootstrap, jQuery</p>
-            <p class="text-muted text-small font-weight-lighter">&copy 2024 Sam Prowse</p>
-        </div>
-    </footer>
-
-
-  </body>
-</html>
+/**************************
+* Title: Portfolio Site CSS
+* Author: Sam Prowse
+**************************/
+
+
+/*--------------------------------------------------------------
+# General
+--------------------------------------------------------------*/
+
+a{
+    color: black;
+}
+
+a:hover {
+    color: black;
+    text-decoration:none;
+}
+
+h2 {
+  font-size: 2em;
+  font-weight: 300;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1em;
+  font-weight: 500;
+  text-align: center;
+}
+
+.blurb {
+  font-size: 1em;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.header-blurb {
+  font-size: 1em;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 1.25em;
+}
+
+.header-h4 {
+  margin-bottom:.3em!important;
+}
+
+.row { 
+  margin-bottom: 60px;
+}
+
+.button-copy {
+  margin-top: 20px;
+  float: left;
+}
+
+.button-hover {
+  transition: 1.5s;
+}
+
+.email-button:hover {
+  background-color: #0056a1;
+}
+
+#emailAddress {
+  border: none;
+  text-align: center;
+  color: #333;
+  float: left;
+}
+
+/*--------------------------------------------------------------
+# Header
+--------------------------------------------------------------*/
+
+header img.profile{
+    border-radius: 100%;
+}
+
+.text-small{
+    font-size:0.85rem;
+}
+
+/*--------------------------------------------------------------
+# Cards
+--------------------------------------------------------------*/
+.project-section {
+  background-color: #f8f9fa;
+}
+
+.card{
+    transition: .3s transform cubic-bezier(.155,1.105,.295,1.12),.3s;
+}
+
+.card-subtitle {
+    font-weight: 300;
+}
+
+.card-text {
+    color: #777;
+    font-weight: 200;
+}
+
+.card-link {
+    color: 
+}
+
+.card:hover{
+    transform: scale(1.02);
+}
+
+.badge a{
+    color: white;
+}
+
+.image-block {
+    background-color: #414e63;
+}
+
+.image-block img {
+    opacity: 0.9;
+}
+
+.image-block img:hover{
+    opacity: 1;
+}
