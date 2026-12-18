@@ -36,6 +36,17 @@ h3 {
   margin-bottom: 60px;
 }
 
+.header-blurb {
+  font-size: 1em;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 1.25em;
+}
+
+.header-h4 {
+  margin-bottom:.3em!important;
+}
+
 .row { 
   margin-bottom: 60px;
 }
